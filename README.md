@@ -51,8 +51,7 @@ npm run dev
 
 ## 📸 界面预览 (Screenshots)
 
-*(建议在此处替换为实际的高清截图)*
-![Screenshot 1](./public/screenshot-1.png)
+![Screenshot 1](./public/screenshot-1.svg)
 
 ## 🛠️ 技术栈 (Tech Stack)
 
