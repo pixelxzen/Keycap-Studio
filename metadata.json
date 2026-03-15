@@ -1,0 +1,5 @@
+{
+  "name": "Keycap Generator",
+  "description": "A tool to generate isometric keycap layouts from text.",
+  "requestFramePermissions": []
+}
