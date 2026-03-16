@@ -35,10 +35,10 @@
 
 ```bash
 # 克隆这个充满强迫症的仓库
-git clone https://github.com/yourusername/keycap-studio.git
+git clone https://github.com/pixelxzen/Keycap-Studio.git
 
 # 进入目录
-cd keycap-studio
+cd Keycap-Studio
 
 # 安装依赖
 npm install
